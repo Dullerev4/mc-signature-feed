@@ -1,0 +1,360 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-16T18:27:01.999Z",
+  "notes": "Signature feed v1 — snapshot of the mc-server-manager bundled anti-cheat signature DB (version 1). Trust model: curated/bundled data always wins conflicts; feed rows may only ADD signal (extra build hashes on known entries, or new entries forced verified:false, report-only).",
+  "entries": [
+    {
+      "id": "meteor-client",
+      "name": "Meteor Client",
+      "category": "client",
+      "severity": "high",
+      "modIds": [
+        "meteor-client"
+      ],
+      "packages": [
+        "meteordevelopment/meteorclient"
+      ],
+      "resourceIds": [
+        "meteor-client:build_number",
+        "meteor-client:commit",
+        "meteor-client:color"
+      ],
+      "brands": [
+        "meteor"
+      ],
+      "sha256": [
+        "fe166e4ccc27de18c6537acc72851f432b1a4850858f1e8cac4c80240a72b4ef"
+      ],
+      "homepage": "https://meteorclient.com"
+    },
+    {
+      "id": "wurst",
+      "name": "Wurst Client",
+      "category": "client",
+      "severity": "high",
+      "modIds": [
+        "wurst"
+      ],
+      "packages": [
+        "net/wurstclient"
+      ],
+      "resourceIds": [
+        "wurst:lines",
+        "wurst:esp_lines",
+        "wurst:quads",
+        "wurst:esp_quads",
+        "wurst:core/fogless_lines",
+        "wurst:pipeline/wurst_depth_test_lines",
+        "wurst:pipeline/wurst_esp_lines",
+        "wurst:pipeline/wurst_quads"
+      ],
+      "brands": [
+        "wurst"
+      ],
+      "sha256": [
+        "b420f33e8402dfee3383654d645bd043985ac71340c58627eab66e1de287bdc4"
+      ],
+      "homepage": "https://www.wurstclient.net"
+    },
+    {
+      "id": "bleachhack",
+      "name": "BleachHack",
+      "category": "client",
+      "severity": "high",
+      "modIds": [
+        "bleachhack"
+      ],
+      "packages": [
+        "org/bleachhack"
+      ],
+      "resourceIds": [],
+      "brands": [
+        "bleachhack"
+      ],
+      "sha256": [
+        "bffbdfb0f6e1e8e3eeeefb1a9d4d54e435606285a0d249ac39e56310769661a7"
+      ],
+      "homepage": "https://bleachhack.org"
+    },
+    {
+      "id": "baritone",
+      "name": "Baritone",
+      "category": "automation",
+      "severity": "high",
+      "modIds": [
+        "baritone"
+      ],
+      "packages": [
+        "baritone"
+      ],
+      "resourceIds": [],
+      "brands": [],
+      "sha256": [
+        "49adfc063cfbfd0b6f08e9d814359807baa2d1768c0d39d6c5968268547cbca6"
+      ],
+      "homepage": "https://github.com/cabaletta/baritone"
+    },
+    {
+      "id": "gamma-utils",
+      "name": "Gamma Utils (Fullbright)",
+      "category": "render",
+      "severity": "medium",
+      "modIds": [
+        "gammautils"
+      ],
+      "packages": [
+        "io/github/sjouwer/gammautils"
+      ],
+      "resourceIds": [
+        "gammautils:gamma",
+        "gammautils:nightvision"
+      ],
+      "brands": [],
+      "sha256": [
+        "1fa56090c812a851cd603f9392372b8c945c585d0c027c5e759c774ece4cdabe"
+      ],
+      "homepage": "https://modrinth.com/mod/gamma-utils"
+    },
+    {
+      "id": "litematica",
+      "name": "Litematica",
+      "category": "building",
+      "severity": "low",
+      "modIds": [
+        "litematica"
+      ],
+      "packages": [
+        "fi/dy/masa/litematica"
+      ],
+      "resourceIds": [],
+      "brands": [],
+      "sha256": [
+        "19fbf46ddc0776c2ff2a1be4cac627b3a236cc4682ce93d01c858e1437e93d4d"
+      ],
+      "homepage": "https://modrinth.com/mod/litematica"
+    },
+    {
+      "id": "tweakeroo",
+      "name": "Tweakeroo",
+      "category": "utility",
+      "severity": "low",
+      "modIds": [
+        "tweakeroo"
+      ],
+      "packages": [
+        "fi/dy/masa/tweakeroo"
+      ],
+      "resourceIds": [],
+      "brands": [],
+      "sha256": [
+        "59319baaedee64b19f341a42393b73d319f2b8297e2009f200a8d2f016c51a87"
+      ],
+      "homepage": "https://modrinth.com/mod/tweakeroo"
+    },
+    {
+      "id": "item-scroller",
+      "name": "Item Scroller",
+      "category": "utility",
+      "severity": "low",
+      "modIds": [
+        "itemscroller"
+      ],
+      "packages": [
+        "fi/dy/masa/itemscroller"
+      ],
+      "resourceIds": [],
+      "brands": [],
+      "sha256": [
+        "5de7400a85812c12c3c11158c845fd03278625acdeeeaa87c050eb56c15baa48"
+      ],
+      "homepage": "https://modrinth.com/mod/item-scroller"
+    },
+    {
+      "id": "inventory-profiles-next",
+      "name": "Inventory Profiles Next",
+      "category": "utility",
+      "severity": "low",
+      "modIds": [
+        "inventoryprofilesnext"
+      ],
+      "packages": [
+        "org/anti_ad/mc/ipnext"
+      ],
+      "resourceIds": [
+        "inventoryprofilesnext:config/rules.txt"
+      ],
+      "brands": [],
+      "sha256": [
+        "e56b105cc36a786650b34ceb1b5af8b4a6b8cb167f02806bb23432bacfd52239"
+      ],
+      "homepage": "https://modrinth.com/mod/inventory-profiles-next"
+    },
+    {
+      "id": "journeymap",
+      "name": "JourneyMap",
+      "category": "map",
+      "severity": "low",
+      "modIds": [
+        "journeymap"
+      ],
+      "packages": [
+        "journeymap"
+      ],
+      "resourceIds": [
+        "journeymap:resource_reload",
+        "journeymap:mob_cache"
+      ],
+      "brands": [],
+      "sha256": [
+        "ef353b81426b6f0094fcccc9035ff4cb0e0e19ac8be6f38244e893645177dbf3"
+      ],
+      "homepage": "https://modrinth.com/mod/journeymap"
+    },
+    {
+      "id": "xaeros-minimap",
+      "name": "Xaero's Minimap",
+      "category": "map",
+      "severity": "low",
+      "modIds": [
+        "xaerominimap"
+      ],
+      "packages": [
+        "xaero"
+      ],
+      "resourceIds": [],
+      "brands": [],
+      "sha256": [
+        "6660950a66226ef62e441a28a37b484a90af3ea3a8e2793f01f3fed1c6678f7b"
+      ],
+      "homepage": "https://modrinth.com/mod/xaeros-minimap"
+    },
+    {
+      "id": "cheatutils",
+      "name": "CheatUtils",
+      "category": "client",
+      "severity": "high",
+      "modIds": [
+        "cheatutils"
+      ],
+      "packages": [
+        "cheatutils/"
+      ],
+      "resourceIds": [],
+      "brands": [],
+      "sha256": [
+        "da1f5cfbd5dc2befb679231c868a286e8fdf6f208c3d0fc167917b274b7ef46c"
+      ],
+      "homepage": "https://www.curseforge.com/minecraft/mc-mods/cheatutils"
+    }
+  ],
+  "unverified": [
+    {
+      "id": "aristois",
+      "name": "Aristois",
+      "category": "client",
+      "severity": "high",
+      "modIds": [
+        "aristois"
+      ]
+    },
+    {
+      "id": "liquidbounce",
+      "name": "LiquidBounce (Nextgen)",
+      "category": "client",
+      "severity": "high",
+      "modIds": [
+        "liquidbounce"
+      ]
+    },
+    {
+      "id": "thunderhack",
+      "name": "ThunderHack (Recode)",
+      "category": "client",
+      "severity": "high",
+      "modIds": [
+        "thunderhack"
+      ]
+    },
+    {
+      "id": "rusherhack",
+      "name": "RusherHack",
+      "category": "client",
+      "severity": "high",
+      "modIds": [
+        "rusherhack"
+      ]
+    },
+    {
+      "id": "future",
+      "name": "Future Client",
+      "category": "client",
+      "severity": "high",
+      "modIds": [
+        "future"
+      ]
+    },
+    {
+      "id": "impact",
+      "name": "Impact",
+      "category": "client",
+      "severity": "high",
+      "modIds": [
+        "impact"
+      ]
+    },
+    {
+      "id": "kami-blue",
+      "name": "KAMI Blue",
+      "category": "client",
+      "severity": "high",
+      "modIds": [
+        "kamiblue"
+      ]
+    },
+    {
+      "id": "advanced-xray",
+      "name": "Advanced XRay",
+      "category": "render",
+      "severity": "high",
+      "modIds": [
+        "advancedxray"
+      ]
+    },
+    {
+      "id": "seedcrackerx",
+      "name": "SeedCrackerX",
+      "category": "world",
+      "severity": "medium",
+      "modIds": [
+        "seedcrackerx"
+      ]
+    },
+    {
+      "id": "world-downloader",
+      "name": "World Downloader",
+      "category": "world",
+      "severity": "medium",
+      "modIds": [
+        "worlddownloader"
+      ]
+    },
+    {
+      "id": "viafabricplus",
+      "name": "ViaFabricPlus",
+      "category": "proxy",
+      "severity": "medium",
+      "modIds": [
+        "viafabricplus"
+      ]
+    },
+    {
+      "id": "modmenu",
+      "name": "Mod Menu",
+      "category": "utility",
+      "severity": "low",
+      "modIds": [
+        "modmenu"
+      ]
+    }
+  ]
+}
