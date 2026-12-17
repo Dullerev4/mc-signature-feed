@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedAt": "2026-12-16T18:27:01.999Z",
-  "notes": "Signature feed v1 — snapshot of the mc-server-manager bundled anti-cheat signature DB (version 1). Trust model: curated/bundled data always wins conflicts; feed rows may only ADD signal (extra build hashes on known entries, or new entries forced verified:false, report-only).",
+  "notes": "Signature feed v1 — snapshot of the mc-server-manager bundled anti-cheat signature DB (version 1). Trust model: curated/bundled data always wins conflicts; feed rows may only ADD signal (extra build hashes on known entries, or new entries forced verified:false, report-only). Brand entries (category 'brand', severity 'low') are client-fingerprint hints, never proof: the minecraft:brand field is free-form and trivially spoofed, and most of these clients are legitimate mods/launchers (Lunar, LabyMod, Feather, Vivecraft, ...). They only ever yield an informational verdict. Caveat: the app's current brand matcher is exact-lowercase, so versioned/compound brands (e.g. lunarclient:vX.Y.Z-YYYY,fabric, 'Feather Fabric') do not match the bare tokens listed here yet — a substring-matcher improvement is planned.",
   "entries": [
     {
       "id": "meteor-client",
@@ -245,6 +245,80 @@
         "da1f5cfbd5dc2befb679231c868a286e8fdf6f208c3d0fc167917b274b7ef46c"
       ],
       "homepage": "https://www.curseforge.com/minecraft/mc-mods/cheatutils"
+    },
+    {
+      "id": "lunarclient",
+      "name": "Lunar Client",
+      "category": "brand",
+      "severity": "low",
+      "brands": [
+        "lunarclient"
+      ]
+    },
+    {
+      "id": "feather",
+      "name": "Feather Client",
+      "category": "brand",
+      "severity": "low",
+      "brands": [
+        "feather"
+      ]
+    },
+    {
+      "id": "labymod",
+      "name": "LabyMod",
+      "category": "brand",
+      "severity": "low",
+      "brands": [
+        "labymod"
+      ]
+    },
+    {
+      "id": "cave-client",
+      "name": "Cave Client",
+      "category": "brand",
+      "severity": "low",
+      "brands": [
+        "cave-client",
+        "caveclient"
+      ]
+    },
+    {
+      "id": "salwyrr",
+      "name": "Salwyrr",
+      "category": "brand",
+      "severity": "low",
+      "brands": [
+        "salwyrr"
+      ]
+    },
+    {
+      "id": "pvplounge",
+      "name": "PvPLounge (PLC18)",
+      "category": "brand",
+      "severity": "low",
+      "brands": [
+        "pvplounge",
+        "plc18"
+      ]
+    },
+    {
+      "id": "crystalware",
+      "name": "Crystalware",
+      "category": "brand",
+      "severity": "low",
+      "brands": [
+        "crystalware"
+      ]
+    },
+    {
+      "id": "vivecraft",
+      "name": "Vivecraft",
+      "category": "brand",
+      "severity": "low",
+      "brands": [
+        "vivecraft"
+      ]
     }
   ],
   "unverified": [

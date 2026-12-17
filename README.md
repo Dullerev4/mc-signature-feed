@@ -33,7 +33,7 @@ Top level: an object. `entries` (array) is required; everything else optional.
     {
       "id": "some-client",      // REQUIRED, stable kebab-case id
       "name": "Some Client",    // display name (ignored for ids the app already knows)
-      "category": "client",     // client|automation|render|world|proxy|building|utility|map (new keys allowed)
+      "category": "client",     // client|automation|render|world|proxy|building|utility|map|brand (new keys allowed; 'brand' = spoofable client-fingerprint hint, report-only)
       "severity": "high",       // low|medium|high — anything else falls back to the category default
       "sha256": ["<64-hex>"],   // known build hashes; lowercase hex only, invalid ones dropped
       "modIds": ["some-client"],// in-game mod ids the scanner matches
